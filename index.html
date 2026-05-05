@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Data Collection Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        .form-container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border: 1px solid #ccc;
+        }
+        h1 {
+            text-align: center;
+            background-color: yellow;
+            display: block;
+            width: fit-content;
+            margin: 10px auto;
+            padding: 5px 10px;
+        }
+        p.sub-title {
+            text-align: center;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+        fieldset {
+            margin-bottom: 20px;
+            border: 1px solid #aaa;
+        }
+        legend {
+            font-weight: bold;
+        }
+        .row {
+            margin-bottom: 10px;
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+        }
+        input[type="text"], input[type="email"], input[type="password"], input[type="number"], input[type="url"], select, textarea {
+            width: 250px;
+            padding: 2px;
+        }
+        .note {
+            background-color: yellow;
+            font-weight: bold;
+            font-size: 0.8rem;
+        }
+        .buttons {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .footer-msg {
+            text-align: center;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h1>Student Data Collection Form</h1>
+    <p class="sub-title">Please fill all the details carefully. <i>All fields are mandatory.</i> <u>Make sure information is correct.</u></p>
+
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <div class="row">
+                <label>Full Name:</label>
+                <input type="text" placeholder="Enter your full name">
+            </div>
+            <div class="row">
+                <label>Email:</label>
+                <input type="email" placeholder="Enter your email">
+            </div>
+            <div class="row">
+                <label>Password:</label>
+                <input type="password" placeholder="Enter password">
+            </div>
+            <div class="row">
+                <label>Age:</label>
+                <input type="number">
+            </div>
+            <div class="row">
+                <label>Date of Birth:</label>
+                <input type="date">
+            </div>
+            <div class="row">
+                <label>Upload Photo:</label>
+                <input type="file">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Academic Information</legend>
+            <div class="row">
+                <label>Branch:</label>
+                <input type="radio" name="branch" value="BCA"> BCA
+                <input type="radio" name="branch" value="B.Tech"> B.Tech
+            </div>
+            <div class="row">
+                <label>Skills:</label>
+                <input type="checkbox"> HTML
+                <input type="checkbox"> CSS
+                <input type="checkbox"> JavaScript
+                <input type="checkbox"> Python
+            </div>
+            <div class="row">
+                <label>Select Year:</label>
+                <select>
+                    <option>--Select Year--</option>
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                    <option>4th Year</option>
+                </select>
+            </div>
+            <div class="row">
+                <label>Portfolio URL:</label>
+                <input type="url" placeholder="https://example.com">
+            </div>
+            <div class="row">
+                <label>Study Time:</label>
+                <input type="time">
+            </div>
+            <div class="row">
+                <label>Preferred Week:</label>
+                <input type="week">
+            </div>
+            <div class="row">
+                <label>Preferred Month:</label>
+                <input type="month">
+            </div>
+            <div class="row">
+                <label>Date & Time of Admission:</label>
+                <input type="datetime-local">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Feedback Section</legend>
+            <div class="row">
+                <label>Rate Your HTML Knowledge (0-10):</label>
+                <input type="range" min="0" max="10">
+            </div>
+            <div class="row">
+                <label style="vertical-align: top;">Write Your Feedback:</label>
+                <textarea rows="4" placeholder="Write your feedback here..."></textarea>
+            </div>
+            <p><span class="note">Note:</span> Range is between 0 to 10.</p>
+        </fieldset>
+
+        <div class="buttons">
+            <button type="submit">Submit Form</button>
+            <button type="reset">Reset Form</button>
+        </div>
+    </form>
+
+    <hr>
+    <p class="footer-msg">Thank you for registering! We will contact you soon.</p>
+</div>
+
+</body>
+</html>
